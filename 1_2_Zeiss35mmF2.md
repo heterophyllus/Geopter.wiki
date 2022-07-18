@@ -16,6 +16,11 @@
 
 [data](images/Zeiss35mmF2/spherochromatism_data_zeiss_35mmF2.txt)
 
+## Transverse Ray Fan
+ <img src="https://github.com/heterophyllus/Geopter/wiki/images/Zeiss35mmF2/transverse_zeiss_35mmF2.png" height="300px" /> 
+
+[data](images/Zeiss35mmF2/transverse_data_zeiss_35mmF2.txt)
+
 ## Wavefront
 ### F0
  <img src="https://github.com/heterophyllus/Geopter/wiki/images/Zeiss35mmF2/wavefront_64x64_zeiss_35mmF2.png" height="300px" /> 
@@ -35,4 +40,4 @@
 ## Geometrical MTF
  <img src="https://github.com/heterophyllus/Geopter/wiki/images/Zeiss35mmF2/geomtf_64x64_zeiss_35mmF2.png" height="300px" /> 
 
-[data](images/Zeiss35mmF2/geomtf_64x64_zeiss_35mmF2.txt)
+[data](images/Zeiss35mmF2/geomtf_64x64_data_zeiss_35mmF2.txt)
