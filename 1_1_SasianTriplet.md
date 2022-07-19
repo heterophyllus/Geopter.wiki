@@ -23,19 +23,19 @@
 
 ## Wavefront
 ### F0
- <img src="https://github.com/heterophyllus/Geopter/wiki/images/SasianTriplet/wavefront_64x64_sasian_triplet.png" height="300px" /> 
+ <img src="https://github.com/heterophyllus/Geopter/wiki/images/SasianTriplet/wavefront_64x64_F0_sasian_triplet.png" height="300px" /> 
 
 [data](images/SasianTriplet/wavefront_64x64_F0_sasian_triplet.txt)
 
 ### F1
  <img src="https://github.com/heterophyllus/Geopter/wiki/images/SasianTriplet/wavefront_64x64_F1_sasian_triplet.png" height="300px" /> 
 
-[data](images/SasianTriplet/wavefront_64x64_F3_sasian_triplet.txt)
+[data](images/SasianTriplet/wavefront_64x64_F1_sasian_triplet.txt)
 
 ### F2
  <img src="https://github.com/heterophyllus/Geopter/wiki/images/SasianTriplet/wavefront_64x64_F2_sasian_triplet.png" height="300px" /> 
 
-[data](images/SasianTriplet/wavefront_64x64_F5_sasian_triplet.txt)
+[data](images/SasianTriplet/wavefront_64x64_F2_sasian_triplet.txt)
 
 ## Geometrical MTF
  <img src="https://github.com/heterophyllus/Geopter/wiki/images/SasianTriplet/geomtf_64x64_sasian_triplet.png" height="300px" /> 
