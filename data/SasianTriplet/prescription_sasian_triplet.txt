@@ -1,0 +1,56 @@
+PRESCRIPTION...
+
+TITLE: Sasian Triplet 50mm F4
+
+NOTE: 
+
+
+Pupil Specs...
+Type:          Entrance Pupil Diameter
+Value:         12.5
+
+Wavelengths...
+   W     Value    Weight
+   0  656.2730    1.0000
+  1*  587.5620    1.0000
+   2  486.1330    1.0000
+
+Fields...
+Field Type: Object Angle
+   F         X         Y    Weight       VUY       VLY       VUX       VLX    AimPtX    AimPtY
+   0    0.0000    0.0000    1.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000
+   1    0.0000   14.0000    1.0000    0.0000    0.0000    0.0000    0.0000    0.0000   -0.0902
+   2    0.0000   20.0000    1.0000    0.0000    0.0000    0.0000    0.0000    0.0000   -0.3143
+
+
+FIRST ORDER DATA...
+Effective Focal Length                               49.9982
+Front Focal Length                                  -37.0992
+Back Focal Length                                    41.2348
+F/#                                                   3.9999
+Reduction Rate                               -200007243.7458
+Object Distance                             10000000000.0000
+Object Angle                                         20.0000
+Image Distance                                       41.2348
+Image Height                                         18.1979
+Entrance Pupil Distance                              11.6793
+Entrance Pupil Radius                                 6.2500
+Exit Pupil Distance                                 -10.0136
+Exit Pupil Radius                                     6.4063
+Optical Invariant                                     2.2748
+
+
+LENS DATA...
+   S           Label          Radius       Thickness        Material           Index          Abbe-d        Aperture        SemiDiam      LclTfrm(X)      LclTfrm(Y)      LclTfrm(Z)      GblTfrm(X)      GblTfrm(Y)      GblTfrm(Z)
+   0                             inf10000000000.000000             AIR        1.000000       89.164716               -3639702346.912941        0.000000        0.00000010000000000.000000       -0.000000       -0.000000-10000000000.000000
+   1                       23.713000        4.831000   N-LAK9_SCHOTT        1.691036       54.708389               -       10.008777        0.000000        0.000000        4.831000        0.000000        0.000000        0.000000
+   2                     7331.288000        5.860000             AIR        1.000000       89.164716               -        8.948262        0.000000        0.000000        5.860000        0.000000        0.000000        4.831000
+   3                      -24.456000        0.975000    N-SF5_SCHOTT        1.672740       32.251614               -        4.791851        0.000000        0.000000        0.975000        0.000000        0.000000       10.691000
+   4                       21.896000        4.822000             AIR        1.000000       89.164716               -        4.777495        0.000000        0.000000        4.822000        0.000000        0.000000       11.666000
+   5                       86.759000        3.127000   N-LAK9_SCHOTT        1.691036       54.708389               -        8.021721        0.000000        0.000000        3.127000        0.000000        0.000000       16.488000
+   6                      -20.494200       41.234784             AIR        1.000000       89.164716               -        8.332039        0.000000        0.000000       41.234784        0.000000        0.000000       19.615000
+   7                             inf        0.000000             AIR        1.000000       89.164716               -       18.215914        0.000000        0.000000        0.000000        0.000000        0.000000       60.849784
+
+
+SURFACE DATA...
+
