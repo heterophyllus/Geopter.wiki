@@ -23,9 +23,9 @@
 
 ## Wavefront
 ### F0
- <img src="https://github.com/heterophyllus/Geopter/wiki/data/Zeiss35mmF2/wavefront_64x64_zeiss_35mmF2.png" height="300px" /> 
+ <img src="https://github.com/heterophyllus/Geopter/wiki/data/Zeiss35mmF2/wavefront_64x64_F0_zeiss_35mmF2.png" height="300px" /> 
 
-[data](data/Zeiss35mmF2/wavefront_64x64_data_zeiss_35mmF2.txt)
+[data](data/Zeiss35mmF2/wavefront_64x64_F0_data_zeiss_35mmF2.txt)
 
 ### F3
  <img src="https://github.com/heterophyllus/Geopter/wiki/data/Zeiss35mmF2/wavefront_64x64_F3_zeiss_35mmF2.png" height="300px" /> 
