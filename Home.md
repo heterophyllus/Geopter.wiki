@@ -5,7 +5,7 @@ Welcome to the Geopter wiki!
 ### Lens
   - [Sasian Triplet](1_1_SasianTriplet)
   - [Zeiss 35mm F2](1_2_Zeiss35mmF2)
-  - [Microscope Objective](1_3_MicroscopeObjective.md)
+  - [Microscope Objective](1_3_MicroscopeObjective)
 
 
 ## Literatures
@@ -13,7 +13,5 @@ Welcome to the Geopter wiki!
   
 - Warren J. Smith: Modern Optical Engineering, McGraw-Hill 2000 ([link](https://spie.org/Publications/Book/781851?SSO=1))
 
-- Herbert Gross: Handbook of Optical Systems, Wiley 2013 ([link](data/HnadbookOfOpticalSystem.zip))
-
-
+- Herbert Gross: Handbook of Optical Systems, Wiley 2013 
 
